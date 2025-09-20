@@ -3,6 +3,7 @@ package postgres
 import (
 	"database/sql"
 	"errors"
+
 	"github.com/yourusername/football-api/internal/domain"
 	"github.com/yourusername/football-api/internal/ports"
 )
